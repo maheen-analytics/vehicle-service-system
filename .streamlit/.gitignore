@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+vehicle_service.db
+.streamlit/secrets.toml
